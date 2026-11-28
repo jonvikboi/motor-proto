@@ -1,0 +1,48 @@
+{
+  "correct": {
+    "sample_index": 19,
+    "source_file": "1000W_1_34_current_intercoil.tdms",
+    "true_class": "intercoil",
+    "pred_class": "intercoil",
+    "pred_prob": 0.9999997615814209,
+    "true_severity_pct": 1.340000033378601,
+    "pred_severity_pct": 2.5380778312683105,
+    "is_misclassified": false,
+    "png": "gradcam_correct.png",
+    "fundamental_hz": 200.1953125,
+    "third_harmonic_hz": 600.5859375,
+    "top_saliency_freqs_hz": [
+      200.1953125,
+      400.390625,
+      898.4375
+    ],
+    "top_saliency_magnitudes": [
+      8.114571571350098,
+      7.169168949127197,
+      3.141291379928589
+    ]
+  },
+  "wrong": {
+    "sample_index": 38,
+    "source_file": "1000W_6_48_current_interturn.tdms",
+    "true_class": "interturn",
+    "pred_class": "intercoil",
+    "pred_prob": 0.9999053478240967,
+    "true_severity_pct": 6.480000019073486,
+    "pred_severity_pct": 2.8887033462524414,
+    "is_misclassified": true,
+    "png": "gradcam_wrong.png",
+    "fundamental_hz": 200.1953125,
+    "third_harmonic_hz": 600.5859375,
+    "top_saliency_freqs_hz": [
+      200.1953125,
+      0.0,
+      991.2109375
+    ],
+    "top_saliency_magnitudes": [
+      21.327102661132812,
+      12.67417049407959,
+      12.281893730163574
+    ]
+  }
+}

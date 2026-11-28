@@ -1,0 +1,617 @@
+{
+  "classes": [
+    "healthy",
+    "interturn",
+    "intercoil"
+  ],
+  "train_power_w": 1000,
+  "current_channels": [
+    "Log/cDAQ1Mod2/ai0",
+    "Log/cDAQ1Mod2/ai2",
+    "Log/cDAQ1Mod2/ai3"
+  ],
+  "fs_hz": 10000.000000000027,
+  "window": 2048,
+  "train_overlap": 0.5,
+  "split_note": "In-motor evaluation uses a 70/15/15 chronological time-block split per recording with 1-window gaps. Time-block splits within one steady-state recording are weaker than cross-recording/cross-motor splits.",
+  "window_counts": {
+    "train": {
+      "healthy": 816,
+      "interturn": 5870,
+      "intercoil": 6065,
+      "total": 12751
+    },
+    "val": {
+      "healthy": 87,
+      "interturn": 627,
+      "intercoil": 648,
+      "total": 1362
+    },
+    "test": {
+      "healthy": 87,
+      "interturn": 627,
+      "intercoil": 648,
+      "total": 1362
+    }
+  },
+  "recording_splits": [
+    {
+      "filename": "1000W_0_00_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "healthy",
+      "severity_pct": 0.0,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_0_68_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 0.68,
+      "n_train": 831,
+      "n_val": 89,
+      "n_test": 89,
+      "n_samples": 1221991,
+      "train_sample_range": [
+        0,
+        851967
+      ],
+      "val_sample_range": [
+        854574,
+        1036845
+      ],
+      "test_sample_range": [
+        1039306,
+        1221577
+      ]
+    },
+    {
+      "filename": "1000W_0_81_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 0.81,
+      "n_train": 856,
+      "n_val": 91,
+      "n_test": 91,
+      "n_samples": 1257990,
+      "train_sample_range": [
+        0,
+        877567
+      ],
+      "val_sample_range": [
+        879773,
+        1066140
+      ],
+      "test_sample_range": [
+        1069905,
+        1256272
+      ]
+    },
+    {
+      "filename": "1000W_1.01_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 1.01,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_12_17_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 12.17,
+      "n_train": 831,
+      "n_val": 89,
+      "n_test": 89,
+      "n_samples": 1221990,
+      "train_sample_range": [
+        0,
+        851967
+      ],
+      "val_sample_range": [
+        854573,
+        1036844
+      ],
+      "test_sample_range": [
+        1039305,
+        1221576
+      ]
+    },
+    {
+      "filename": "1000W_1_34_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 1.34,
+      "n_train": 1016,
+      "n_val": 109,
+      "n_test": 109,
+      "n_samples": 1492990,
+      "train_sample_range": [
+        0,
+        1041407
+      ],
+      "val_sample_range": [
+        1044273,
+        1267504
+      ],
+      "test_sample_range": [
+        1269655,
+        1492886
+      ]
+    },
+    {
+      "filename": "1000W_21_69_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 21.69,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_2_00_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 2.0,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_2_26_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 2.26,
+      "n_train": 841,
+      "n_val": 90,
+      "n_test": 90,
+      "n_samples": 1236990,
+      "train_sample_range": [
+        0,
+        862207
+      ],
+      "val_sample_range": [
+        865073,
+        1049392
+      ],
+      "test_sample_range": [
+        1052055,
+        1236374
+      ]
+    },
+    {
+      "filename": "1000W_2_70_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 2.7,
+      "n_train": 840,
+      "n_val": 90,
+      "n_test": 90,
+      "n_samples": 1234990,
+      "train_sample_range": [
+        0,
+        861183
+      ],
+      "val_sample_range": [
+        863673,
+        1047992
+      ],
+      "test_sample_range": [
+        1050355,
+        1234674
+      ]
+    },
+    {
+      "filename": "1000W_3_35_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 3.35,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_3_93_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 3.93,
+      "n_train": 914,
+      "n_val": 98,
+      "n_test": 98,
+      "n_samples": 1342991,
+      "train_sample_range": [
+        0,
+        936959
+      ],
+      "val_sample_range": [
+        939274,
+        1139977
+      ],
+      "test_sample_range": [
+        1142156,
+        1342859
+      ]
+    },
+    {
+      "filename": "1000W_4_41_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 4.41,
+      "n_train": 910,
+      "n_val": 97,
+      "n_test": 97,
+      "n_samples": 1337991,
+      "train_sample_range": [
+        0,
+        932863
+      ],
+      "val_sample_range": [
+        935774,
+        1134429
+      ],
+      "test_sample_range": [
+        1137906,
+        1336561
+      ]
+    },
+    {
+      "filename": "1000W_6_48_current_interturn.tdms",
+      "power_w": 1000,
+      "label": "interturn",
+      "severity_pct": 6.48,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    },
+    {
+      "filename": "1000W_7_56_current_intercoil.tdms",
+      "power_w": 1000,
+      "label": "intercoil",
+      "severity_pct": 7.56,
+      "n_train": 816,
+      "n_val": 87,
+      "n_test": 87,
+      "n_samples": 1200000,
+      "train_sample_range": [
+        0,
+        836607
+      ],
+      "val_sample_range": [
+        839180,
+        1017355
+      ],
+      "test_sample_range": [
+        1020613,
+        1198788
+      ]
+    }
+  ],
+  "class_weights": {
+    "healthy": 2.35561203956604,
+    "interturn": 0.3274581730365753,
+    "intercoil": 0.31692981719970703
+  },
+  "baseline_rf": {
+    "macro_f1": 0.9680112141399961,
+    "accuracy": 0.9574155653450808,
+    "per_class_f1": {
+      "healthy": 0.9942857142857143,
+      "interturn": 0.9557796741660202,
+      "intercoil": 0.953968253968254
+    },
+    "confusion_matrix": [
+      [
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        616,
+        11
+      ],
+      [
+        1,
+        46,
+        601
+      ]
+    ]
+  },
+  "cnn": {
+    "macro_f1": 0.8641742581661366,
+    "accuracy": 0.9287812041116006,
+    "per_class_f1": {
+      "healthy": 0.7111111111111111,
+      "interturn": 0.9529983792544571,
+      "intercoil": 0.9284132841328413
+    },
+    "confusion_matrix": [
+      [
+        48,
+        0,
+        39
+      ],
+      [
+        0,
+        588,
+        39
+      ],
+      [
+        0,
+        19,
+        629
+      ]
+    ],
+    "severity": {
+      "faulty_MAE_pct": 1.9692518711090088,
+      "faulty_spearman": 0.8078334152598663,
+      "faulty_spearman_pval": 1.5283774031249239e-294,
+      "all_windows_MAE_pct": 1.8543294668197632,
+      "n_faulty_windows": 1275
+    }
+  },
+  "cross_motor": {},
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5544459802657365,
+      "val_loss": 0.7395808100700378,
+      "val_macro_f1": 0.6262666761791099
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.29329615764319894,
+      "val_loss": 0.34158816933631897,
+      "val_macro_f1": 0.8232527771610348
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1964171674847603,
+      "val_loss": 0.5423866510391235,
+      "val_macro_f1": 0.8533788759680739
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.20157631859183311,
+      "val_loss": 0.16575759649276733,
+      "val_macro_f1": 0.8518543916694763
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.13250310080125927,
+      "val_loss": 0.28635281324386597,
+      "val_macro_f1": 0.8435028437791284
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.12285793414339423,
+      "val_loss": 0.8165700435638428,
+      "val_macro_f1": 0.7362410410340332
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1340906817652285,
+      "val_loss": 0.15994474291801453,
+      "val_macro_f1": 0.9643248132139224
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.15140087150037287,
+      "val_loss": 0.21310624480247498,
+      "val_macro_f1": 0.9526359600703408
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.09926582506857812,
+      "val_loss": 0.24468401074409485,
+      "val_macro_f1": 0.9537070146220884
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.08543126949109137,
+      "val_loss": 0.13447362184524536,
+      "val_macro_f1": 0.9816180831306882
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.09625452392734588,
+      "val_loss": 0.11578056216239929,
+      "val_macro_f1": 0.9842327702262765
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.06808864630758762,
+      "val_loss": 0.0883634015917778,
+      "val_macro_f1": 0.9851831389672862
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.07982111684046686,
+      "val_loss": 0.13684862852096558,
+      "val_macro_f1": 0.9764668822894986
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.06036632827017456,
+      "val_loss": 0.1809743344783783,
+      "val_macro_f1": 0.9698455320188636
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.05709333900827915,
+      "val_loss": 0.13266971707344055,
+      "val_macro_f1": 0.9764557574444434
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.05513788937591016,
+      "val_loss": 0.16414235532283783,
+      "val_macro_f1": 0.9691257128328067
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.05551340231671929,
+      "val_loss": 0.2076810896396637,
+      "val_macro_f1": 0.9501174571123051
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.05061246933415532,
+      "val_loss": 0.12621942162513733,
+      "val_macro_f1": 0.9879738266176433
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.04754175305832178,
+      "val_loss": 0.15211498737335205,
+      "val_macro_f1": 0.9736442794940302
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.050111339297145605,
+      "val_loss": 0.3853539526462555,
+      "val_macro_f1": 0.9248424086450114
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.046385519695468246,
+      "val_loss": 0.08592096716165543,
+      "val_macro_f1": 0.9900653350319661
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.041243216558359566,
+      "val_loss": 0.18887904286384583,
+      "val_macro_f1": 0.96261328642382
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.03958595341304317,
+      "val_loss": 0.09307841956615448,
+      "val_macro_f1": 0.9884967249499269
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.034510187935084105,
+      "val_loss": 0.09693704545497894,
+      "val_macro_f1": 0.9921556274298329
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.03304218836594373,
+      "val_loss": 0.1247418001294136,
+      "val_macro_f1": 0.9738317250619418
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.02596005020197481,
+      "val_loss": 0.11294899880886078,
+      "val_macro_f1": 0.9801279685000616
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.027310880802106113,
+      "val_loss": 0.0825859010219574,
+      "val_macro_f1": 0.9895424772272063
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.02411708960076794,
+      "val_loss": 0.07219994068145752,
+      "val_macro_f1": 0.9899360698379643
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.02409393643029034,
+      "val_loss": 0.0907769501209259,
+      "val_macro_f1": 0.9873587578565505
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.0265478651993908,
+      "val_loss": 0.10102193057537079,
+      "val_macro_f1": 0.9858820402943179
+    }
+  ],
+  "seed": 42
+}

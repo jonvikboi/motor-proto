@@ -1,0 +1,13 @@
+seed: 42
+thermal:
+  csv: data/emt/measures_v2.csv
+  test_profiles: [60, 62, 74]   # if absent, random held-out profiles are chosen and printed
+  n_val: 3
+faults:
+  dir: data/kaist_pmsm
+  train_power_w: 1000
+  current_channels: ["Log/cDAQ1Mod2/ai0", "Log/cDAQ1Mod2/ai2", "Log/cDAQ1Mod2/ai3"]
+  fs_hz: 100000                 # overwritten by wf_increment if present
+  target_fs_hz: 10000
+  window: 2048                  # ~0.2 s at 10 kHz ≈ 10+ electrical cycles
+  train_overlap: 0.5
